@@ -2,18 +2,18 @@
 
 > **This is a small personal experiment with $1 trades, not investment advice.** A few days of wins says little: one loss at 85c wipes out about 6 wins (at 70c, about 2), and results like these can reverse at any time. Don't put in money you can't afford to lose.
 
-_Updated Dec 1, 1:15 PM ET. Each row is one trade, added when the market settles._
+_Updated Dec 1, 1:30 PM ET. Each row is one trade, added when the market settles._
 
 | | Trades | Won | Lost | Win rate | Profit |
 |---|--:|--:|--:|--:|--:|
-| **Today** | 16 | 14 | 2 | 88% | **-$0.19** |
-| **All time** | 83 | 74 | 9 | 89% | **+$1.07** |
+| **Today** | 17 | 15 | 2 | 88% | **-$0.14** |
+| **All time** | 84 | 75 | 9 | 89% | **+$1.12** |
 
 ## By day
 
 | Day | Trades | Won | Lost | Profit |
 |---|--:|--:|--:|--:|
-| Tue Dec 01 | 16 | 14 | 2 | -$0.19 |
+| Tue Dec 01 | 17 | 15 | 2 | -$0.14 |
 | Mon Nov 30 | 30 | 27 | 3 | +$0.88 |
 | Sun Nov 29 | 11 | 10 | 1 | +$0.41 |
 | Fri Nov 27 | 19 | 17 | 2 | -$0.11 |
@@ -23,6 +23,7 @@ _Updated Dec 1, 1:15 PM ET. Each row is one trade, added when the market settles
 
 | Market closed (ET) | Bought | Price | Paid | Result | Profit |
 |---|---|--:|--:|---|--:|
+| Dec 1 1:30 PM | YES x1 | 95c | $0.95 | Won | +$0.05 |
 | Dec 1 1:15 PM | YES x1 | 95c | $0.95 | Won | +$0.05 |
 | Dec 1 1:00 PM | NO x1 | 93c | $0.93 | Won | +$0.07 |
 | Dec 1 12:15 PM | NO x1 | 93c | $0.93 | Won | +$0.07 |
