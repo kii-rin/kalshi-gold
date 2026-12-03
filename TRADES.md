@@ -2,7 +2,7 @@
 
 > **This is a small personal experiment with $1 trades, not investment advice.** A few days of wins says little: one loss at 85c wipes out about 6 wins (at 70c, about 2), and results like these can reverse at any time. Don't put in money you can't afford to lose.
 
-_Updated Dec 3, 2:45 AM ET. Each row is one trade, added when the market settles._
+_Updated Dec 3, 3:30 AM ET. Each row is one trade, added when the market settles._
 
 | | Trades | Won | Lost | Win rate | Profit |
 |---|--:|--:|--:|--:|--:|
@@ -153,3 +153,7 @@ _Updated Dec 3, 2:45 AM ET. Each row is one trade, added when the market settles
 | Nov 26 7:15 PM | NO x1 | 85c | $0.85 | Won | +$0.15 |
 | Nov 26 6:45 PM | YES x1 | 91c | $0.91 | Won | +$0.09 |
 | Nov 26 6:30 PM | YES x1 | 93c | $0.93 | Won | +$0.07 |
+
+## Problems
+
+- Dec 3 3:00 AM KXGOLD15M-26DEC030300-00: no result - Kalshi gave no result after 30 min; check the Kalshi app
