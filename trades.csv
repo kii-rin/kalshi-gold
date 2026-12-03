@@ -127,3 +127,4 @@ closed,ticker,side,contracts,price_c,paid,result,profit,note
 1796275800,KXGOLD15M-26DEC030030-30,no,1.0,80.2,0.80,won,0.20,
 1796283000,KXGOLD15M-26DEC030230-30,no,1.0,86.8,0.87,won,0.13,
 1796283900,KXGOLD15M-26DEC030245-45,no,1.0,94.6,0.95,won,0.05,
+1796284800,KXGOLD15M-26DEC030300-00,no,1.0,,0.93,no result,,Kalshi gave no result after 30 min; check the Kalshi app
