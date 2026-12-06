@@ -2,7 +2,7 @@
 
 > **This is a small personal experiment with $1 trades, not investment advice.** A few days of wins says little: one loss at 85c wipes out about 6 wins (at 70c, about 2), and results like these can reverse at any time. Don't put in money you can't afford to lose.
 
-_Updated Dec 6, 6:27 PM ET. Each row is one trade, added when the market settles._
+_Updated Dec 6, 6:57 PM ET. Each row is one trade, added when the market settles._
 
 | | Trades | Won | Lost | Win rate | Profit |
 |---|--:|--:|--:|--:|--:|
@@ -207,6 +207,7 @@ _Updated Dec 6, 6:27 PM ET. Each row is one trade, added when the market settles
 
 ## Problems
 
+- Dec 6 7:00 PM KXGOLD15M-26DEC061900-00: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 6 6:30 PM KXGOLD15M-26DEC061830-30: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 4 4:30 PM KXGOLD15M-26DEC041630-30: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 4 3:45 PM KXGOLD15M-26DEC041545-45: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
