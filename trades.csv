@@ -201,3 +201,4 @@ closed,ticker,side,contracts,price_c,paid,result,profit,note
 1796634900,KXGOLD15M-26DEC070415-15,no,,,,order failed,,"Kalshi POST /portfolio/events/orders -> 400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}"
 1796635800,KXGOLD15M-26DEC070430-30,no,,,,order failed,,"Kalshi POST /portfolio/events/orders -> 400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}"
 1796641200,KXGOLD15M-26DEC070600-00,yes,,,,order failed,,"Kalshi POST /portfolio/events/orders -> 400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}"
+1796643000,KXGOLD15M-26DEC070630-30,yes,,,,order failed,,"Kalshi POST /portfolio/events/orders -> 400 {""error"":{""code"":""insufficient_balance"",""message"":""insufficient balance""}}"
