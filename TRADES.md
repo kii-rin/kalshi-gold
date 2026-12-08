@@ -2,7 +2,7 @@
 
 > **This is a small personal experiment with $1 trades, not investment advice.** A few days of wins says little: one loss at 85c wipes out about 6 wins (at 70c, about 2), and results like these can reverse at any time. Don't put in money you can't afford to lose.
 
-_Updated Dec 8, 3:44 AM ET. Each row is one trade, added when the market settles._
+_Updated Dec 8, 4:59 AM ET. Each row is one trade, added when the market settles._
 
 | | Trades | Won | Lost | Win rate | Profit |
 |---|--:|--:|--:|--:|--:|
@@ -207,6 +207,7 @@ _Updated Dec 8, 3:44 AM ET. Each row is one trade, added when the market settles
 
 ## Problems
 
+- Dec 8 5:00 AM KXGOLD15M-26DEC080500-00: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 8 3:45 AM KXGOLD15M-26DEC080345-45: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 8 3:00 AM KXGOLD15M-26DEC080300-00: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 8 1:45 AM KXGOLD15M-26DEC080145-45: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
@@ -226,4 +227,3 @@ _Updated Dec 8, 3:44 AM ET. Each row is one trade, added when the market settles
 - Dec 7 7:30 PM KXGOLD15M-26DEC071930-30: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 7 7:00 PM KXGOLD15M-26DEC071900-00: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
 - Dec 7 4:45 PM KXGOLD15M-26DEC071645-45: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
-- Dec 7 3:00 PM KXGOLD15M-26DEC071500-00: order failed - Kalshi POST /portfolio/events/orders -> 400 {"error":{"code":"insufficient_balance","message":"insufficient balance"}}
